@@ -9,6 +9,13 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow:wght@300;400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
+  <style>
+    .hero { min-height: 65vh; min-height: 65svh; align-items: center; padding-bottom: 48px; background: radial-gradient(ellipse at 70% 30%, #381015, #0a0a0a 68%); }
+    .hero-wordmark { font-family: var(--font-display); font-size: clamp(3rem, 13vw, 11rem); line-height: .95; margin-bottom: 20px; letter-spacing: .025em; overflow-wrap: anywhere; }
+    .hero-bg, .noise { display: none; }
+    .press-actions { margin-top: 0; }
+    @media(max-width:760px) { .hero { min-height: 0; padding-top: calc(var(--header-h) + 56px); padding-bottom: 48px; } }
+  </style>
 </head>
 <body>
   <!-- Noise overlay -->
@@ -37,11 +44,14 @@
     <!-- Hero -->
     <section class="hero" id="inicio">
       <div class="hero-bg">
-        <img src="assets/hero.jpg" alt="Dillingher en vivo sobre el escenario" class="hero-img">
+        
         <div class="hero-overlay"></div>
         <div class="hero-gradient"></div>
       </div>
       <div class="hero-content container">
+        <p class="eyebrow">Rock argentino</p>
+        <h1 class="hero-wordmark">DILLINGHER</h1>
+        <p class="hero-lead">Música original. Identidad propia.</p>
         <div class="hero-actions reveal">
           <a href="#musica" class="btn btn-primary">Escuchar ahora</a>
           <a href="#fechas" class="btn btn-ghost">Próximas fechas</a>
@@ -276,9 +286,9 @@
             <a class="btn btn-primary" href="https://soundcloud.com/dillingher/dillingher_ideologia" target="_blank" rel="noopener noreferrer">Escuchar Ideología</a>
           </div>
           <div class="press-panel">
-            <img class="press-photo" src="assets/hero.jpg" alt="Imagen promocional de Dillingher" loading="lazy">
+            
             <div class="press-actions">
-              <a class="btn btn-ghost" href="assets/hero.jpg" download="Dillingher-promocional.jpg">Descargar imagen</a>
+              
               <a class="btn btn-ghost" href="#contacto">Booking y prensa</a>
               <a class="btn btn-ghost" href="https://soundcloud.com/dillingher" target="_blank" rel="noopener noreferrer">SoundCloud</a>
               <button type="button" class="btn btn-ghost" onclick="window.print()">Imprimir / guardar PDF</button>
